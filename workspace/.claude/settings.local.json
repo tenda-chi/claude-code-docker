@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Bash(find:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(cp:*)",
+      "Bash(rename:*)",
+      "Bash(for file in *anstg05*:*)",
+      "Bash(do mv:*)",
+      "Bash(done)",
+      "Bash(ls:*)",
+      "Bash(sed:*)",
+      "Bash(grep:*)",
+      "Bash(chmod:*)",
+      "WebFetch(domain:docs.anthropic.com)",
+      "mcp__docker-commands__list_containers",
+      "mcp__docker-commands__list_images"
+    ],
+    "deny": []
+  }
+}

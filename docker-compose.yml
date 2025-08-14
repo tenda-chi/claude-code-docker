@@ -1,0 +1,30 @@
+# version: '3.8'
+
+services:
+  claude:
+    build: .
+    container_name: claude_code
+    stdin_open: true
+    tty: true
+    environment:
+      - ANTHROPIC_AUTH_TOKEN=some-api-key
+      - ANTHROPIC_BASE_URL=https://llm.proxy/api/anthropic
+    volumes:
+      - ./workspace:/workspace
+      - ./claude/.claude:/home/node/.claude
+      - ./claude/.claude.json:/home/node/.claude.json
+    working_dir: /workspace
+    extra_hosts:
+      - 'host.docker.internal:host-gateway'
+    networks:
+      - claude_network
+    restart: unless-stopped
+
+volumes:
+  claude_config:
+    driver: local
+
+networks:
+  claude_network:
+    driver: bridge
+

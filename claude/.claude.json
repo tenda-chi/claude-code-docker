@@ -1,0 +1,54 @@
+{
+  "numStartups": 18,
+  "installMethod": "unknown",
+  "autoUpdates": true,
+  "verbose": "true",
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "memory-command": 6,
+    "theme-command": 8,
+    "prompt-queue": 9,
+    "enter-to-steer-in-relatime": 11,
+    "todo-list": 12,
+    "# for memory": 13,
+    "install-github-app": 14,
+    "permissions": 15,
+    "drag-and-drop-images": 16,
+    "double-esc": 17,
+    "continue": 18
+  },
+  "promptQueueUseCount": 3,
+  "firstStartTime": "2025-07-16T01:38:31.916Z",
+  "userID": "123",
+  "projects": {
+    "/workspace": {
+      "allowedTools": [],
+      "history": [],
+      "mcpContextUris": [],
+      "mcpServers": {
+        "docker-commands": {
+          "type": "http",
+          "url": "http://host.docker.internal:3000/mcp"
+        }
+      },
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": true,
+      "projectOnboardingSeenCount": 4,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false,
+      "lastTotalWebSearchRequests": 0,
+      "hasCompletedProjectOnboarding": true
+    }
+  },
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "1.0.53",
+  "subscriptionNoticeCount": 0,
+  "hasAvailableSubscription": false,
+  "cachedChangelog": "",
+  "changelogLastFetched": 1755088763790,
+  "fallbackAvailableWarningThreshold": 0.5,
+  "lastReleaseNotesSeen": "1.0.70",
+  "isQualifiedForDataSharing": false,
+  "hasAcknowledgedCostThreshold": true
+}
